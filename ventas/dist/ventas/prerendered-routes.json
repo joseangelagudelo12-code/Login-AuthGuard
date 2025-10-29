@@ -1,0 +1,9 @@
+{
+  "routes": {
+    "/": {},
+    "/inicio": {},
+    "/login": {},
+    "/perfil": {},
+    "/productos": {}
+  }
+}

@@ -1,0 +1,14 @@
+<app-navbar></app-navbar>
+
+<h2>Catalogo de Productos</h2>
+
+<div>
+  <div *ngFor="let producto of productos">
+    <img [src]="producto.imagen" width="200">
+    <h3>{{ producto.nombre }}</h3>
+    <p>Precio: ${{ producto.precio }}</p>
+    <p>Stock: {{ producto.stock }}</p>
+  </div>
+</div>
+
+<app-footer></app-footer>
